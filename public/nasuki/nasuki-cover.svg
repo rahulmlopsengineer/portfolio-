@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1c1622" />
+      <stop offset="60%" stop-color="#0e0e11" />
+      <stop offset="100%" stop-color="#08080a" />
+    </radialGradient>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7b7b" />
+      <stop offset="100%" stop-color="#e24a4a" />
+    </linearGradient>
+    <linearGradient id="phoneBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a3a42" />
+      <stop offset="50%" stop-color="#202025" />
+      <stop offset="100%" stop-color="#141418" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="25" stdDeviation="35" flood-color="#000000" flood-opacity="0.8" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1200" height="750" fill="url(#bgGlow)" />
+
+  <!-- Subtle Blueprint Grid Lines -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="100" y1="0" x2="100" y2="750" />
+    <line x1="300" y1="0" x2="300" y2="750" />
+    <line x1="500" y1="0" x2="500" y2="750" />
+    <line x1="700" y1="0" x2="700" y2="750" />
+    <line x1="900" y1="0" x2="900" y2="750" />
+    <line x1="1100" y1="0" x2="1100" y2="750" />
+    <line x1="0" y1="150" x2="1200" y2="150" />
+    <line x1="0" y1="300" x2="1200" y2="300" />
+    <line x1="0" y1="450" x2="1200" y2="450" />
+    <line x1="0" y1="600" x2="1200" y2="600" />
+  </g>
+
+  <!-- Left Editorial Hero Text inside graphic -->
+  <g transform="translate(100, 180)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="220" height="32" rx="16" fill="#1f1f26" stroke="#ffffff" stroke-opacity="0.1" />
+    <circle cx="16" cy="16" r="4" fill="#e24a4a" />
+    <text x="28" y="21" fill="#f5f5f7" font-family="monospace" font-size="11" font-weight="600" letter-spacing="1.5">ON-DEVICE AI // MOBILE</text>
+
+    <!-- Main Title & Mark -->
+    <text x="0" y="90" fill="#ffffff" font-family="Georgia, serif" font-size="54" font-weight="500" letter-spacing="-1">NASUKI</text>
+    <text x="0" y="130" fill="#a0a0a8" font-family="sans-serif" font-size="18" font-weight="400" letter-spacing="-0.2">Offline-first local LLM inference on mobile devices.</text>
+
+    <!-- Architecture highlights -->
+    <g transform="translate(0, 180)">
+      <rect x="0" y="0" width="360" height="60" rx="12" fill="#141418" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="20" y="26" fill="#e24a4a" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1">ENGINE</text>
+      <text x="20" y="46" fill="#f0f0f4" font-family="sans-serif" font-size="14" font-weight="500">llama.rn · llama.cpp C++ Runtime</text>
+    </g>
+
+    <g transform="translate(0, 255)">
+      <rect x="0" y="0" width="360" height="60" rx="12" fill="#141418" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="20" y="26" fill="#4fc3d9" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1">ACTIVE MODEL</text>
+      <text x="20" y="46" fill="#f0f0f4" font-family="sans-serif" font-size="14" font-weight="500">Gemma 2 2B (Q4_K_M GGUF)</text>
+    </g>
+
+    <g transform="translate(0, 330)">
+      <rect x="0" y="0" width="360" height="60" rx="12" fill="#141418" stroke="#ffffff" stroke-opacity="0.08" />
+      <text x="20" y="26" fill="#57d39a" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1">PRIVACY &amp; PERSISTENCE</text>
+      <text x="20" y="46" fill="#f0f0f4" font-family="sans-serif" font-size="14" font-weight="500">100% Offline SQLite · Zero Telemetry</text>
+    </g>
+  </g>
+
+  <!-- Right Smartphone Mockup Illustration -->
+  <g transform="translate(680, 70)" filter="url(#shadow)">
+    <!-- Device Body -->
+    <rect x="0" y="0" width="360" height="620" rx="46" fill="#0e0e11" stroke="url(#phoneBorder)" stroke-width="4" />
+    
+    <!-- Screen Surface -->
+    <rect x="14" y="14" width="332" height="592" rx="36" fill="#111114" />
+
+    <!-- Dynamic Island / Speaker -->
+    <rect x="125" y="24" width="110" height="24" rx="12" fill="#000000" />
+    <circle cx="215" cy="36" r="4.5" fill="#1a1a24" />
+
+    <!-- App Header inside Phone -->
+    <g transform="translate(32, 65)">
+      <!-- Authentic Logo Hexagon -->
+      <g transform="translate(0, 4) scale(0.35)">
+        <path d="M88 50 L69 83 L31 83 L12 50 L31 17 L69 17 Z" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" fill="none" />
+        <line x1="50" y1="47" x2="50" y2="26" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+        <line x1="50" y1="47" x2="69" y2="40" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+        <line x1="50" y1="47" x2="63" y2="66" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+        <line x1="50" y1="47" x2="37" y2="66" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+        <line x1="50" y1="47" x2="31" y2="40" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+        <circle cx="50" cy="47" r="5" fill="#e24a4a" />
+        <circle cx="50" cy="26" r="4" fill="#ffffff" />
+        <circle cx="69" cy="40" r="4" fill="#ffffff" />
+        <circle cx="63" cy="66" r="4" fill="#ffffff" />
+        <circle cx="37" cy="66" r="4" fill="#ffffff" />
+        <circle cx="31" cy="40" r="4" fill="#ffffff" />
+      </g>
+      <text x="42" y="24" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700" letter-spacing="0.5">NASUKI</text>
+      <rect x="220" y="8" width="68" height="22" rx="11" fill="#e24a4a" fill-opacity="0.15" />
+      <text x="232" y="23" fill="#ff7b7b" font-family="monospace" font-size="10" font-weight="700">OFFLINE</text>
+    </g>
+
+    <!-- Chat Messages Preview -->
+    <g transform="translate(32, 125)">
+      <!-- Assistant Bubble -->
+      <rect x="0" y="0" width="260" height="72" rx="16" fill="#1a1a20" />
+      <text x="16" y="24" fill="#a0a0a8" font-family="sans-serif" font-size="11" font-weight="600">Gamma 2B (On-Device)</text>
+      <text x="16" y="44" fill="#f0f0f4" font-family="sans-serif" font-size="12" font-weight="400">Model loaded into RAM. Ready</text>
+      <text x="16" y="60" fill="#f0f0f4" font-family="sans-serif" font-size="12" font-weight="400">for private offline inference.</text>
+
+      <!-- User Bubble -->
+      <g transform="translate(60, 90)">
+        <rect x="0" y="0" width="220" height="52" rx="16" fill="#f0f0f4" />
+        <text x="16" y="24" fill="#111114" font-family="sans-serif" font-size="12" font-weight="500">Explain how local LLM</text>
+        <text x="16" y="40" fill="#111114" font-family="sans-serif" font-size="12" font-weight="500">weights are loaded in Expo.</text>
+      </g>
+
+      <!-- Assistant Streaming Bubble with Telemetry -->
+      <g transform="translate(0, 160)">
+        <rect x="0" y="0" width="275" height="110" rx="16" fill="#1a1a20" stroke="#e24a4a" stroke-opacity="0.25" />
+        <text x="16" y="24" fill="#ff7b7b" font-family="sans-serif" font-size="11" font-weight="600">Gamma 2B · Streaming</text>
+        <text x="16" y="46" fill="#ffffff" font-family="sans-serif" font-size="12">GGUF weights are mapped directly</text>
+        <text x="16" y="64" fill="#ffffff" font-family="sans-serif" font-size="12">via mmap to avoid duplicating RAM</text>
+        <text x="16" y="82" fill="#ffffff" font-family="sans-serif" font-size="12">footprint across the bridge...</text>
+
+        <!-- Telemetry bar -->
+        <rect x="12" y="94" width="251" height="1" fill="#ffffff" fill-opacity="0.08" />
+        <text x="14" y="103" fill="#a0a0a8" font-family="monospace" font-size="8.5">14.6 tok/s · 310ms TTFT · llama.rn</text>
+      </g>
+    </g>
+
+    <!-- Floating Bottom Nav Bar -->
+    <g transform="translate(56, 520)">
+      <rect x="0" y="0" width="248" height="54" rx="27" fill="#161618" stroke="#ffffff" stroke-opacity="0.12" />
+      <circle cx="45" cy="27" r="16" fill="#ffffff" />
+      <circle cx="45" cy="27" r="6" fill="#161618" />
+      <circle cx="104" cy="27" r="5" fill="#7c7c82" />
+      <circle cx="144" cy="27" r="5" fill="#7c7c82" />
+      <circle cx="184" cy="27" r="5" fill="#7c7c82" />
+    </g>
+  </g>
+</svg>
