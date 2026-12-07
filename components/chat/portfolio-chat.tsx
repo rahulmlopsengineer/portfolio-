@@ -84,7 +84,7 @@ export default function PortfolioChat({ open, onClose }: { open: boolean; onClos
             {busy && <p className="portfolio-chat__typing"><span /><span /><span /><span className="sr-only">Assistant is responding</span></p>}
           </div>
         )}
-        {error && <p className="portfolio-chat__error" role="status">The assistant couldn’t reply. Check that the Groq API key is configured, then try again.</p>}
+        {error && <p className="portfolio-chat__error" role="status">The assistant couldn’t connect to Groq. Check GROQ_API_KEY and GROQ_MODEL in .env, then restart the dev server.</p>}
       </div>
 
       <form className="portfolio-chat__composer" onSubmit={submit}>

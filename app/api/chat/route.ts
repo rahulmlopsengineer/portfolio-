@@ -55,7 +55,7 @@ export async function POST(request: Request): Promise<Response> {
 
   try {
     const result = streamText({
-      model: groq(process.env.GROQ_MODEL || "openai/gpt-oss-120b"),
+      model: groq(process.env.GROQ_MODEL || "openai/gpt-oss-20b"),
       instructions: assistantInstructions,
       messages: await convertToModelMessages(safeMessages),
       maxOutputTokens: 500,
